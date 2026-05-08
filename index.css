@@ -35,7 +35,7 @@ h1 {
     width: 350px;
 }
 
-
+/* ROW LAYOUT FOR PRODUCTS */
 #products {
     display: grid;
     flex-wrap: nowrap;
@@ -50,16 +50,15 @@ h1 {
     background: #fddde6;
 }
 
-
 .emoji {
     border-radius: 8px;
     background: #FFFCFD;
     display: flex;
-
+    /* make it horizontal */
     align-items: center;
     gap: 15px;
     text-align: left;
-
+    /* no more center */
 }
 
 button {
@@ -67,6 +66,7 @@ button {
     margin: 2px;
     cursor: pointer;
     background: #FFC0CB;
+    /* baby pink */
     border: 2px solid gray;
     border-radius: 6px;
     font-weight: 500;
@@ -124,4 +124,3 @@ button:disabled {
     display: flex;
     gap: 8px;
 }
-
