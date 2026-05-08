@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmetics Shop</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <h1> 🍒Glam Cosmetics<span>Cart <span id="count">0</span></span></h1>
+
+    <div class="grid">
+        <div class="box">
+            <h2>Products Listing</h2>
+            <div id="products"></div>
+        </div>
+
+        <div class="box">
+            <h2>Shopping Cart</h2>
+            <div id="cart"></div>
+            <div class="total">Total: <span id="total">₱0</span></div>
+            <div class="cart-buttons">
+                <button onclick="clearCart()">Clear Cart</button>
+                <button onclick="checkout()">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module">
+        import { init } from './product.js';
+        init();
+    </script>
+</body>
+
+</html>
